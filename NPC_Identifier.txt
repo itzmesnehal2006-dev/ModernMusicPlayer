@@ -1,0 +1,8 @@
+# NPC Identifier
+
+This file contains NPC identification functionality.
+
+## Features
+- Identify NPCs by their unique identifiers
+- Track NPC locations and states
+- Manage NPC interactions
